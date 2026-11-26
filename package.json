@@ -25,7 +25,7 @@
     "vite": "7.3.2",
     "vite-plugin-singlefile": "2.3.0"
   },
-  "description": "Lights Out, le puzzle des lumières : chaque pression inverse la case et ses quatre voisines. Six tailles, trois difficultés, défi du jour, indices et records locaux.",
+  "description": "Éteins Tout, le puzzle des lumières : chaque pression inverse la case et ses quatre voisines. Six tailles, trois difficultés, défi du jour, indices et records locaux.",
   "license": "AGPL-3.0-or-later",
   "author": "Geoffroy (Hylst)"
 }

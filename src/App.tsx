@@ -1107,7 +1107,7 @@ export default function App() {
                 Créateur : Hylst - Geoffroy
               </div>
               <h1 className="mt-1 text-4xl font-black tracking-[-0.05em] text-white sm:text-6xl">
-                Lights <span className="text-amber-300 drop-shadow-[0_0_18px_rgba(250,204,21,0.72)]">Out</span>
+                Éteins <span className="text-amber-300 drop-shadow-[0_0_18px_rgba(250,204,21,0.72)]">Tout</span>
               </h1>
               <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-300 sm:text-base">
                 Éteins toutes les lumières. Chaque pression inverse une case et ses quatre voisines directes.

@@ -1,12 +1,12 @@
-# Lights Out
+# Éteins Tout
 
 **Éteins toutes les lumières.**
 
-Lights Out, le puzzle des lumières : chaque pression inverse la case et ses quatre voisines. Six tailles, trois difficultés, défi du jour, indices et records locaux.
+Éteins Tout, le puzzle des lumières : chaque pression inverse la case et ses quatre voisines. Six tailles, trois difficultés, défi du jour, indices et records locaux.
 
 Joue ici : [games.hylst.fr/lightsout/](https://games.hylst.fr/lightsout/)
 
-![Lights Out](og-image.png)
+![Éteins Tout](og-image.png)
 
 ## Comment on joue
 
