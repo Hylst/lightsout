@@ -1104,7 +1104,7 @@ export default function App() {
             </div>
             <div>
               <div className="text-xs font-bold uppercase tracking-[0.34em] text-cyan-200/80">
-                Créateur : Hylst - Geoffroy
+                Créateur : Geoffroy Streit (Hylst) avec l'aide d'une IA
               </div>
               <h1 className="mt-1 text-4xl font-black tracking-[-0.05em] text-white sm:text-6xl">
                 Éteins <span className="text-amber-300 drop-shadow-[0_0_18px_rgba(250,204,21,0.72)]">Tout</span>
@@ -1337,7 +1337,7 @@ export default function App() {
         </main>
 
         <footer className="mt-7 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-5 text-xs text-slate-500 sm:flex-row">
-          <span>Application créée par Hylst - Geoffroy.</span>
+          <span>Application créée par Geoffroy Streit (Hylst) avec l'aide d'une IA.</span>
           <span>React, Vite, Tailwind CSS et Web Audio API.</span>
         </footer>
       </div>

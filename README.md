@@ -2,7 +2,7 @@
 
 **Éteins toutes les lumières.**
 
-Éteins Tout, le puzzle des lumières : chaque pression inverse la case et ses quatre voisines. Six tailles, trois difficultés, défi du jour, indices et records locaux.
+Éteins Tout, le puzzle des lumières : chaque pression inverse la case et ses quatre voisines. Quatre tailles, trois difficultés, défi du jour, indices et records locaux.
 
 Joue ici : [games.hylst.fr/lightsout/](https://games.hylst.fr/lightsout/)
 
@@ -10,11 +10,11 @@ Joue ici : [games.hylst.fr/lightsout/](https://games.hylst.fr/lightsout/)
 
 ## Comment on joue
 
-- Trois tailles de grille de 3x3 à 6x6, trois difficultés calibrées de 5 à 11 pressions.
+- Quatre tailles de grille de 3x3 à 6x6, trois difficultés calibrées de 5 à 11 pressions.
 - Mode aléatoire, défi du jour et remise à zéro de la même grille.
 - Solveur intégré : indice, nombre de pressions restantes et progression.
 - Chrono au premier coup, compteur de pressions, annulation et records locaux par grille.
-- Son et musique synthétisés avec Web Audio, plein écran, clavier et tactile.
+- Son et musique synthétisés avec Web Audio, plein écran, souris et tactile.
 
 ## Technique
 
