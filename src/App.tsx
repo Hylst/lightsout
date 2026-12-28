@@ -1337,7 +1337,7 @@ export default function App() {
         </main>
 
         <footer className="mt-7 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-5 text-xs text-slate-500 sm:flex-row">
-          <span>Application créée par Geoffroy Streit (Hylst) avec l'aide d'une IA.</span>
+          <span>Application créée par Geoffroy Streit (Hylst) avec l'aide d'une IA. Graphismes générés par IA.</span>
           <span>React, Vite, Tailwind CSS et Web Audio API.</span>
         </footer>
       </div>
